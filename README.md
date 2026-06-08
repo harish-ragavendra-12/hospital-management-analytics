@@ -1,316 +1,387 @@
 # 🏥 Hospital Management Analytics Dashboard
 
-## Project Overview
+A comprehensive healthcare analytics dashboard built using **Python, PostgreSQL, SQL, Streamlit, and Plotly** to analyze hospital operations, patient trends, doctor performance, appointments, treatments, prescriptions, and revenue insights.
 
-Hospital Management Analytics Dashboard is a data analytics project built using Python, SQL, PostgreSQL, and Streamlit. The project analyzes hospital operations and provides actionable insights related to patients, doctors, appointments, departments, and revenue.
-
-The dashboard enables users to monitor key hospital metrics through interactive visualizations and business intelligence reports.
+The project focuses on transforming raw hospital data into meaningful business insights through interactive visualizations and SQL-driven analytics.
 
 ---
 
-## Objectives
+## 📌 Project Overview
 
-* Analyze patient demographics and treatment information.
-* Monitor doctor performance and workload.
-* Track appointment trends and status distribution.
-* Evaluate department-level performance.
-* Analyze hospital revenue and payment patterns.
-* Build an end-to-end analytics solution using SQL and Python.
+Hospitals generate large amounts of operational and clinical data every day. This project provides a centralized analytics dashboard that helps stakeholders monitor:
 
----
+- Patient demographics and disease trends
+- Doctor performance and workload
+- Appointment statistics
+- Treatment effectiveness and costs
+- Prescription patterns
+- Revenue and billing insights
 
-## Tech Stack
-
-### Programming Language
-
-* Python
-
-### Database
-
-* PostgreSQL
-
-### Libraries
-
-* Pandas
-* Streamlit
-* Plotly
-* SQLAlchemy
-* Psycopg2
-
-### Tools
-
-* PyCharm
-* Git
-* GitHub
+The dashboard enables data-driven decision-making through interactive reports and KPIs.
 
 ---
 
-## Database Schema
+## 🎯 Objectives
+
+- Analyze patient demographics and healthcare trends.
+- Track doctor performance and consultation metrics.
+- Monitor appointment scheduling and status.
+- Evaluate treatment frequency and costs.
+- Analyze prescription patterns and medication usage.
+- Generate revenue insights for hospital management.
+- Build an end-to-end analytics solution using SQL and Python.
+
+---
+
+## 🛠 Tech Stack
+
+| Technology | Purpose |
+|------------|----------|
+| Python | Data Processing |
+| PostgreSQL | Database Management |
+| SQL | Data Analysis & Business Queries |
+| Pandas | Data Manipulation |
+| Streamlit | Interactive Dashboard |
+| Plotly | Data Visualization |
+| Git & GitHub | Version Control |
+
+---
+
+## 🗄 Database Schema
 
 The project consists of the following tables:
 
 ### Patients
-
-Stores patient information such as:
-
-* Patient ID
-* Patient Name
-* Age
-* Gender
-* City
-* Disease
-* Admission Date
-* Discharge Date
-* Treatment Cost
-* Insurance Status
+Stores patient demographics, disease details, admission information, insurance status, and treatment costs.
 
 ### Doctors
-
-Stores doctor information:
-
-* Doctor ID
-* Doctor Name
-* Gender
-* Department
-* Experience Years
-* Joining Date
+Stores doctor information including department, experience, and joining details.
 
 ### Departments
-
-Stores hospital department details.
+Stores hospital department information.
 
 ### Appointments
-
-Stores appointment records:
-
-* Appointment ID
-* Appointment Date
-* Appointment Status
-* Patient ID
-* Doctor ID
+Tracks patient-doctor appointments and appointment status.
 
 ### Treatments
-
-Stores treatment details and treatment costs.
+Stores treatment records, treatment dates, and treatment costs.
 
 ### Prescriptions
-
-Stores prescription information and medication details.
+Stores prescribed medicines, dosage, and duration.
 
 ### Bills
-
-Stores billing and payment information.
+Stores billing information including payment method and payment status.
 
 ### Users
-
-Stores application user credentials and roles.
+Stores system user details.
 
 ---
 
-## Analytics Modules
+## 📊 Dashboard Modules
 
-### 1. Patient Analytics
+### 1️⃣ Overview Dashboard
 
-#### Business Insights
+Provides high-level KPIs:
 
-* Total Patients
-* Average Age
-* Gender Distribution
-* Top Disease
-* Disease Distribution
-* Patients by City
-* Average Treatment Cost
+- Total Patients
+- Total Doctors
+- Total Appointments
+- Total Treatments
+- Total Prescriptions
+- Total Revenue
+
+---
+
+### 2️⃣ Patient Analytics
+
+#### KPIs
+
+- Average Patient Age
+- Average Length of Stay
+- Most Common Disease
 
 #### Visualizations
 
-* Gender Distribution Pie Chart
-* Disease Distribution Bar Chart
-* Patients by City Bar Chart
+- Gender Distribution
+- Age Group Distribution
+- Disease Distribution
+- Insurance Distribution
+- Monthly Admissions
+- Patients by City
+
+#### SQL Concepts Used
+
+- Aggregations
+- CASE Statements
+- GROUP BY
+- Date Functions
 
 ---
 
-### 2. Doctor Analytics
+### 3️⃣ Doctor Analytics
 
-#### Business Insights
+#### KPIs
 
-* Total Doctors
-* Doctors per Department
-* Average Experience
-* Patients Handled per Doctor
+- Average Experience
 
 #### Visualizations
 
-* Doctors per Department Bar Chart
-* Patients Handled per Doctor Bar Chart
+- Doctors per Department
+- Patients Handled per Doctor
+- Top Consulted Doctors
+- Revenue Generated by Doctor
+
+#### SQL Concepts Used
+
+- Joins
+- Aggregations
+- Window Functions (RANK)
 
 ---
 
-### 3. Department Analytics
-
-#### Business Insights
-
-* Total Departments
-* Doctors per Department
-* Patients per Department
+### 4️⃣ Appointment Analytics
 
 #### Visualizations
 
-* Department-wise Doctor Distribution
-* Department-wise Patient Distribution
+- Appointment Status Distribution
+- Monthly Appointments
+- Appointments by Department
+- Top Appointment Doctors
+- Doctor Appointment Rankings
+
+#### SQL Concepts Used
+
+- Joins
+- CTEs
+- Window Functions
+- Percentage Calculations
 
 ---
 
-### 4. Appointment Analytics
+### 5️⃣ Revenue Analytics
 
-#### Business Insights
+#### KPIs
 
-* Total Appointments
-* Appointment Status Distribution
-* Monthly Appointments
+- Total Revenue
+- Average Bill Amount
 
 #### Visualizations
 
-* Appointment Status Pie Chart
-* Monthly Appointments Trend Line Chart
+- Revenue by Payment Method
+- Paid vs Pending Bills
+- Revenue by Department
+- Monthly Revenue Trend
+
+#### SQL Concepts Used
+
+- Aggregations
+- Window Functions
+- Revenue Analysis
+- Running Totals
 
 ---
 
-### 5. Revenue Analytics
+### 6️⃣ Treatment Analytics
 
-#### Business Insights
+#### KPIs
 
-* Total Revenue
-* Revenue by Payment Method
-* Paid vs Pending Bills
-* Monthly Revenue
+- Average Treatment Cost
 
 #### Visualizations
 
-* Revenue by Payment Method Bar Chart
-* Paid vs Pending Bills Pie Chart
-* Monthly Revenue Trend Line Chart
+- Treatment Frequency
+- Treatment Revenue
+- Monthly Treatments
+- Top Doctors by Treatments
+
+#### SQL Concepts Used
+
+- Joins
+- Aggregations
+- Revenue Analysis
 
 ---
 
-## Project Structure
+### 7️⃣ Prescription Analytics
 
-hospital_management_analytics/
+#### KPIs
 
-├── app.py
+- Average Prescription Duration
 
+#### Visualizations
+
+- Top Prescribed Medicines
+- Prescriptions per Doctor
+- Monthly Prescriptions
+
+#### SQL Concepts Used
+
+- Joins
+- Aggregations
+- Trend Analysis
+
+---
+
+## 📈 Key Business Insights
+
+- Identify the most common diseases among patients.
+- Monitor patient admission trends.
+- Evaluate doctor workload and performance.
+- Track treatment costs and revenue generation.
+- Analyze prescription behavior and medicine demand.
+- Measure appointment trends and hospital utilization.
+- Understand revenue contribution across departments.
+
+---
+
+## 🧠 SQL Concepts Implemented
+
+### Joins
+
+```sql
+INNER JOIN
+LEFT JOIN
+```
+
+### Aggregations
+
+```sql
+COUNT()
+SUM()
+AVG()
+ROUND()
+```
+
+### Window Functions
+
+```sql
+RANK()
+SUM() OVER()
+```
+
+### Common Table Expressions (CTEs)
+
+```sql
+WITH monthly_revenue AS (...)
+```
+
+### Date Functions
+
+```sql
+DATE_TRUNC()
+```
+
+### Conditional Logic
+
+```sql
+CASE WHEN
+```
+
+---
+
+## 📂 Project Structure
+
+```text
+hospital-management-analytics/
+│
 ├── analysis/
-
 │   ├── patient_analysis.py
-
 │   ├── doctor_analysis.py
-
-│   ├── department_analysis.py
-
 │   ├── appointment_analysis.py
-
-│   └── revenue_analysis.py
-
+│   ├── revenue_analysis.py
+│   ├── treatment_analysis.py
+│   └── prescription_analysis.py
+│
 ├── database/
-
 │   └── db_connection.py
-
-├── data/
-
+│
+├── sql/
+│   ├── schema.sql
+│   └── sample_data.sql
+│
+├── app.py
 ├── requirements.txt
-
-└── README.md
-
----
-
-## Key Performance Indicators (KPIs)
-
-The dashboard provides the following KPIs:
-
-* Total Patients
-* Total Doctors
-* Total Departments
-* Total Appointments
-* Total Revenue
+├── README.md
+└── screenshots/
+```
 
 ---
 
-## How to Run the Project
+## 🚀 How to Run the Project
 
-### 1. Clone Repository
+### Clone Repository
 
+```bash
 git clone https://github.com/harish-ragavendra-12/hospital-management-analytics.git
+```
 
-cd hospital_management_analytics
+### Navigate to Project
 
-### 2. Create Virtual Environment
+```bash
+cd hospital-management-analytics
+```
 
+### Create Virtual Environment
+
+```bash
 python -m venv .venv
+```
 
-### 3. Activate Virtual Environment
+### Activate Environment
 
-Windows:
+**Windows**
 
+```bash
 .venv\Scripts\activate
+```
 
-### 4. Install Dependencies
+### Install Dependencies
 
+```bash
 pip install -r requirements.txt
+```
 
-### 5. Configure PostgreSQL Connection
+### Run Streamlit Application
 
-Update database credentials inside:
-
-database/db_connection.py
-
-### 6. Run Streamlit Dashboard
-
+```bash
 streamlit run app.py
+```
 
 ---
 
-## Key Skills Demonstrated
+## 📷 Dashboard Screenshots
 
-* SQL Query Writing
-* PostgreSQL Database Design
-* Data Cleaning and Analysis
-* Pandas Data Manipulation
-* Data Visualization with Plotly
-* Interactive Dashboard Development
-* Business Analytics
-* Streamlit Application Development
+Add screenshots of:
 
----
+- Overview Dashboard
+- Patient Analytics
+- Doctor Analytics
+- Appointment Analytics
+- Revenue Analytics
+- Treatment Analytics
+- Prescription Analytics
 
-## Learning Outcomes
-
-This project demonstrates:
-
-* End-to-End Data Analytics Workflow
-* Relational Database Design
-* SQL-Based Business Insights
-* Data Visualization Techniques
-* Dashboard Development Best Practices
-* Real-World Healthcare Analytics Use Cases
+inside the `screenshots/` folder.
 
 ---
 
-## Future Enhancements
+## 🎓 Learning Outcomes
 
-* Treatment Analytics Dashboard
-* Prescription Analytics Dashboard
-* Patient Admission Trend Analysis
-* Revenue Forecasting
-* Doctor Performance Scorecards
-* Advanced Dashboard Filters
-* User Authentication and Authorization
-* Export Reports to Excel/PDF
+Through this project, I gained hands-on experience in:
+
+- Relational Database Design
+- PostgreSQL Database Management
+- Advanced SQL Query Writing
+- Business Intelligence & Analytics
+- Healthcare Data Analysis
+- Data Visualization using Plotly
+- Dashboard Development using Streamlit
+- Git & GitHub Version Control
 
 ---
 
-## Author
+## 👨‍💻 Author
 
-Harish Ragavendra
+**Harish Ragavendra**
 
-Aspiring Data Analyst / Data Scientist
-
-Skills: Python, SQL, PostgreSQL, Pandas, NumPy, Matplotlib, Plotly, Streamlit, Data Analytics, Data Visualization
+---
