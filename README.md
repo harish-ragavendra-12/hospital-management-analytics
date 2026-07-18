@@ -344,7 +344,7 @@ pip install -r requirements.txt
 ### Run Streamlit Application
 
 ```bash
-streamlit run app.py
+dashboard run app.py
 ```
 
 ---
